@@ -1,0 +1,24 @@
+{
+  "id": "editorplus",
+  "title": "EditorPlus",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "flags": {
+    "canUpload": true
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "description": "","esmodules": ["scripts/main.js"],
+  "styles": [],
+  "packs": []
+}
